@@ -55,7 +55,7 @@ pipeline {
             steps {
                 sh 'docker rm -f backend-app || true'
                 sh "docker pull ${DOCKER_HUB_REPO}:${IMAGE_TAG}"
-                sh "docker run -d --name backend-app -p 8080:8080 ${DOCKER_HUB_REPO}:${IMAGE_TAG}"
+                sh "docker run -d --name backend-app -p 8081:8080 ${DOCKER_HUB_REPO}:${IMAGE_TAG}"
             }
         }
 
