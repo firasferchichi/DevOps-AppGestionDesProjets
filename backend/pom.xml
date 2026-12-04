@@ -33,6 +33,11 @@
     <properties>
         <java.version>17</java.version>
     </properties>
+    <properties>
+        <sonar.host.url>http://172.22.159.145:9000</sonar.host.url>
+        <sonar.login>sqp_5f6632c984d87d2e68a4ca6f1ea67d0642507ac7</sonar.login>
+        <sonar.projectKey>backend-app</sonar.projectKey>
+    </properties>
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
